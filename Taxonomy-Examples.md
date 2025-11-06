@@ -10,4 +10,4 @@ Taxonomy is also known as phylogeny
 
 # Chordate Classification
 
-<img width="1556" height="886" alt="image" src="https://github.com/user-attachments/assets/7899bd8e-ea04-4242-9da9-18399a9a650f" />
+<img alt="image" src="https://github.com/user-attachments/assets/7899bd8e-ea04-4242-9da9-18399a9a650f" />
