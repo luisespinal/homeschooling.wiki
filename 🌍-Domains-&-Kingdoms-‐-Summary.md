@@ -10,21 +10,30 @@ All living things are grouped into **three domains** and **six kingdoms**, based
 ### 1. Domain: Archaea
 - Kingdom: **Archaea**
 - Among the **oldest forms of life**.
-- **Unicellular**, **prokaryotic**, reproduce **asexually**.
+- **Unicellular**, **prokaryotic** (no nucleus), reproduce **asexually**.
 - Cell walls **lack peptidoglycan**.
 - **Autotrophic** (make own food by **chemosynthesis**).
 - Found in **extreme environments** like hot springs or deep-sea vents.
+  - **Examples:**
+    - *Methanogens* — make methane gas  
+    - *Halophiles* — live in salty water  
+    - *Thermophiles* — live in hot springs  
 
 ---
 
 ### 2. Domain: Bacteria
 - Kingdom: **Bacteria**
-- **Unicellular prokaryotes**, cell walls **contain peptidoglycan**.
+- **Unicellular prokaryotes** (no nucleus), cell walls **contain peptidoglycan**.
 - Can be **autotrophic** or **heterotrophic**.
 - Reproduce **asexually** (binary fission) or **sexually** (conjugation).
 - Found **everywhere**: soil, water, skin, etc.
 - Roles: **decomposers**, **nitrogen fixers**, some cause disease.
 - **Antibiotics** target their peptidoglycan cell walls.
+- Some **helpful**, some **harmful**
+  - **Examples:**
+    - *E. coli* — helps digestion  
+    - *Streptococcus* — causes strep throat  
+    - *Cyanobacteria* — make oxygen in water  
 
 ---
 
@@ -33,21 +42,46 @@ All living things are grouped into **three domains** and **six kingdoms**, based
 - Contains four kingdoms: **Plantae, Fungi, Animalia, Protista**.
 
 #### Kingdom Plantae
-- **Multicellular**, **autotrophic**, **cell walls of cellulose**.
+- **Multicellular** 
+- **autotrophic** (makes own food with photosynthesis) 
+- **cell walls of cellulose**.
 - Reproduce **sexually or asexually**.
+    - **Examples:** 
+      - trees, 
+      - grass, 
+      - ferns
+      - moss
 
 #### Kingdom Fungi
-- **Multicellular (except yeast)**, **heterotrophic**, **cell walls of chitin**.
+- **Multicellular (except yeast)**
+- **heterotrophic** (gets food from environment)
+- **cell walls of chitin**.
 - Absorb food; reproduce **sexually or asexually**.
+    - **Examples:** mushrooms, mold, yeast
 
 #### Kingdom Animalia
-- **Multicellular**, **heterotrophic**, **no cell walls**.
+- **Multicellular**
+- **heterotrophic** (must eat other living things)
+- **no cell walls**.
 - Reproduce **sexually**.
+    - **Examples:** 
+      - humans, 
+      - dogs, 
+      - fish, 
+      - insects,
+      - sponges
 
 #### Kingdom Protista
-- **Unicellular or multicellular**, **autotrophic or heterotrophic**.
-- Very **diverse**; may act like plants, animals, or fungi.
+- **Unicellular or multicellular**, 
+- **autotrophic or heterotrophic**.
+- Very **diverse**; 
+  - may act like plants, animals, or fungi.
+    - anything that is not a plant, or animal or fungi **goes here!**
 - Reproduce **sexually or asexually**.
+    - **Examples:** 
+      - amoeba, 
+      - paramecium, 
+      - some algae 
 
 ---
 
