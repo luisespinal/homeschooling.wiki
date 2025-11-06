@@ -11,3 +11,7 @@ Taxonomy is also known as phylogeny
 # Chordate Classification
 
 <img alt="image" src="https://github.com/user-attachments/assets/7899bd8e-ea04-4242-9da9-18399a9a650f" />
+
+# We Are Related to the Starfishes!
+
+<img width="515" height="628" alt="image" src="https://github.com/user-attachments/assets/064d4516-7163-4fb5-958f-70797591af9d" />
